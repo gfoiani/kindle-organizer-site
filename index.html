@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kindle Organizer — organize your Kindle library</title>
+    <meta
+      name="description"
+      content="A desktop app to browse your Kindle library, fetch covers, build collections synced to Calibre, and auto-classify books with an on-device AI model."
+    />
+    <meta name="theme-color" content="#1a1a2e" />
+
+    <!-- Open Graph / social preview -->
+    <meta property="og:title" content="Kindle Organizer" />
+    <meta
+      property="og:description"
+      content="Browse your Kindle library, fetch covers, build collections, and auto-classify books with on-device AI."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236366f1' stroke-width='2'%3E%3Cpath d='M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ───── Hero ───── -->
+    <header class="hero">
+      <nav class="nav container">
+        <a class="brand" href="#">
+          <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+          <span>Kindle Organizer</span>
+        </a>
+        <a class="nav-link" href="https://github.com/gfoiani/kindle-organizer" target="_blank" rel="noopener">
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+
+      <div class="hero-content container">
+        <span class="badge" id="version-badge">Free &amp; open source</span>
+        <h1>Organize your Kindle library.</h1>
+        <p class="subtitle">
+          Browse every book on your device in a visual grid, fetch missing covers, build collections
+          that sync back through Calibre, and sort your library into genres with an on-device AI model —
+          no data ever leaves your machine.
+        </p>
+
+        <div class="downloads" id="downloads">
+          <a class="btn btn-primary" id="dl-mac" href="https://github.com/gfoiani/kindle-organizer/releases/latest" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/></svg>
+            <span><strong>Download for macOS</strong><small id="dl-mac-sub">Universal · .dmg</small></span>
+          </a>
+          <a class="btn btn-secondary" id="dl-win" href="https://github.com/gfoiani/kindle-organizer/releases/latest" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.1L10.5 4v7.5H3V5.1zM10.5 12.5V20L3 18.9V12.5h7.5zM11.5 3.86L21 2.5v9H11.5V3.86zM21 12.5V21.5l-9.5-1.36V12.5H21z"/></svg>
+            <span><strong>Download for Windows</strong><small id="dl-win-sub">Installer · .exe</small></span>
+          </a>
+        </div>
+        <p class="downloads-note" id="downloads-note">
+          Latest release on
+          <a href="https://github.com/gfoiani/kindle-organizer/releases/latest" target="_blank" rel="noopener">GitHub</a>.
+        </p>
+      </div>
+
+      <p class="formats container">
+        Supports <code>MOBI</code> · <code>AZW</code> · <code>AZW3</code> · <code>KFX</code> · <code>EPUB</code> · <code>PDF</code>
+      </p>
+    </header>
+
+    <main>
+    <!-- ───── Screenshot ───── -->
+    <section class="container shot-wrap">
+      <div class="shot" id="shot" aria-hidden="true">
+        <!-- TODO: replace with a real screenshot (e.g. screenshots/library.png) -->
+        <span>App screenshot goes here</span>
+      </div>
+    </section>
+
+    <!-- ───── Features ───── -->
+    <section class="container features">
+      <h2>Everything you need to tidy up your library</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🔌</div>
+          <h3>Auto-detect Kindle</h3>
+          <p>Plug in over USB and the device is detected automatically — books load into a visual grid.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🖼️</div>
+          <h3>Automatic covers</h3>
+          <p>Fetches cover art from iTunes, Open Library and Google Books, with ISBN lookup and a local cache.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🤖</div>
+          <h3>On-device AI sorting</h3>
+          <p>Classify books into genre collections with a multilingual model that runs entirely on your machine.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🗂️</div>
+          <h3>Collections</h3>
+          <p>Create, rename and assign books to collections — written back to Calibre's <code>metadata.calibre</code>.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✏️</div>
+          <h3>Edit metadata</h3>
+          <p>Fix messy titles and authors; pull publication year, genre and description for each book.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🔄</div>
+          <h3>Hot-plug &amp; Calibre sync</h3>
+          <p>Auto-refreshes when a Kindle is connected, and imports your existing Calibre tag collections.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ───── Install ───── -->
+    <section class="container install">
+      <h2>Installing</h2>
+      <div class="install-grid">
+        <div class="install-col">
+          <h3>macOS</h3>
+          <p>With <a href="https://brew.sh" target="_blank" rel="noopener">Homebrew</a> (recommended):</p>
+          <pre><code>brew tap gfoiani/kindle-organizer
+brew install --cask kindle-organizer</code></pre>
+          <p class="muted">
+            Or download the <code>.dmg</code> above. The app isn't signed with a paid certificate, so on
+            first launch right-click the app → <strong>Open</strong> (or System Settings → Privacy &amp;
+            Security → <strong>Open Anyway</strong>).
+          </p>
+        </div>
+        <div class="install-col">
+          <h3>Windows</h3>
+          <p>Download the <code>.exe</code> installer above and run it.</p>
+          <p class="muted">
+            SmartScreen may warn on an unsigned app: click <strong>More info</strong> →
+            <strong>Run anyway</strong>. Windows remembers the choice.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    </main>
+
+    <!-- ───── Footer ───── -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>Kindle Organizer · MIT License</span>
+        <span class="footer-links">
+          <a href="https://github.com/gfoiani/kindle-organizer" target="_blank" rel="noopener">Source</a>
+          <a href="https://github.com/gfoiani/kindle-organizer/releases" target="_blank" rel="noopener">Releases</a>
+          <a href="https://github.com/gfoiani/kindle-organizer/issues" target="_blank" rel="noopener">Issues</a>
+        </span>
+      </div>
+      <p class="container disclaimer">
+        Not affiliated with Amazon. “Kindle” is a trademark of Amazon.com, Inc.
+      </p>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
