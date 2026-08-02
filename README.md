@@ -41,7 +41,11 @@ Branch: `main` / `/ (root)`**. The site goes live at
 Add a `CNAME` file containing your domain (e.g. `kindle.fancypixel.it`) and point a DNS
 `CNAME` record at `gfoiani.github.io`, then set the domain under Settings → Pages.
 
-## Add a screenshot
+## The screenshot
 
-Drop an image at `screenshots/library.png` and replace the `.shot` placeholder in
-`index.html` with `<img src="screenshots/library.png" alt="Kindle Organizer" />`.
+`screenshots/library.jpg` is the image inside the `.shot` figure in `index.html`.
+
+To replace it: capture the window only (macOS: `⇧⌘4` then `Space`), crop away the
+transparent/black shadow margin so the window edge is the image edge — `.shot` supplies
+the border, radius and shadow — and update the `width`/`height` attributes to the new
+pixel size so the page reserves the right space while the image loads.
