@@ -125,7 +125,13 @@
           <h3>macOS</h3>
           <p>With <a href="https://brew.sh" target="_blank" rel="noopener">Homebrew</a> (recommended):</p>
           <pre><code>brew tap gfoiani/kindle-organizer
+brew trust --tap gfoiani/kindle-organizer
 brew install --cask kindle-organizer</code></pre>
+          <p class="muted">
+            Homebrew 6 refuses to load casks from third-party taps until you trust them, so the
+            <code>brew trust</code> step is required once — without it the install stops with
+            <em>“Refusing to load cask … from untrusted tap”</em>.
+          </p>
           <p class="muted">
             Or download the <code>.dmg</code> above. The app isn't signed with a paid certificate, so on
             first launch right-click the app → <strong>Open</strong> (or System Settings → Privacy &amp;
